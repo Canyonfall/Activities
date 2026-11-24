@@ -54,6 +54,16 @@ StartChasing stores the target and enables chasing. StopChasing disables chasing
 ### W8
 In step 2, Vector3.forward always point to the global positive Z direction, and transform.forward point to the direction that the Muskrat facing (local). As a result, after Muskrat turn around, only transform.forward can let it move forward.
 
+
+### W9
+#### Activity 1: Final Project Breakdown
+Google Draw Link: https://docs.google.com/drawings/d/1Lqs6hZ0XFLPlN1vWtZzjIw0IMw5ya8QGdQG6LSvRjss/edit?usp=sharing
+I assigned Cat's Operation, Timer, Cat's Animation States. 
+
+#### Activity 2
+I create a special platforming level, with ground, platforms, ceiling, different items. 
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
