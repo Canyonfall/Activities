@@ -64,6 +64,13 @@ I assigned Cat's Operation, Timer, Cat's Animation States.
 I create a special platforming level, with ground, platforms, ceiling, different items. 
 
 
+### W10
+#### Break-down Drawing: 
+<img width="825" height="619" alt="Screenshot 2026-11-30 at 6 04 35 PM" src="https://github.com/user-attachments/assets/5aa6bf84-3165-4ada-9757-5426511d5190" />
+
+I work on item's destroyed effect and plays an explosion VFX and sound effect, and the explosion VFX disappears after the effect play.
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
